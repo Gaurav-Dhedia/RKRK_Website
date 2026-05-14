@@ -1,0 +1,131 @@
+/* ================= CONTACT SECTION ================= */
+.contact-section {
+    padding: 60px 20px;
+    background-color: #f4f6ff;
+}
+
+/* CONTAINER */
+.contact-container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+/* HEADING */
+.contact-container h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-intro {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* SUCCESS MESSAGE */
+.success-msg {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* GRID */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* CONTACT INFO */
+.contact-info {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info h2 {
+    margin-bottom: 15px;
+    color: #4a6cf7;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* FORM */
+.contact-form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* INPUT BOX */
+.input-box {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* TEXTAREA */
+.input-box textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* ERROR */
+.err {
+    color: red;
+    font-size: 12px;
+}
+
+/* BUTTON */
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #4a6cf7;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #3653c7;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+.map-container {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}

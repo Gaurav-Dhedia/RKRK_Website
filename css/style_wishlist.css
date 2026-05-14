@@ -1,0 +1,155 @@
+/* ================= CONTAINER ================= */
+.wishlist-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 50px auto;
+}
+
+.wishlist-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 38px;
+    color: #333;
+}
+
+/* ================= GRID ================= */
+.wishlist-items {
+    display: grid;
+
+    /* EXACTLY 3 CARDS ON DESKTOP */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+    justify-items: center;
+}
+
+/* ================= CARD ================= */
+.wishlist-card {
+    width: 100%;
+    max-width: 350px;
+
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 14px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.wishlist-card:hover {
+    transform: translateY(-6px);
+}
+
+/* ================= IMAGE ================= */
+.wishlist-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* ================= CONTENT ================= */
+.wishlist-card h3 {
+    font-size: 20px;
+    color: #333;
+    padding: 18px 18px 8px;
+}
+
+.price {
+    color: #7494ec;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 0 18px 18px;
+}
+
+/* ================= BUTTONS ================= */
+.actions {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    padding: 0 18px 20px;
+
+    margin-top: auto;
+}
+
+.actions .btn {
+    width: 100%;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #7494ec;
+    color: #fff;
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.actions .btn:hover {
+    background: #5a78d6;
+}
+
+.actions .remove {
+    background: #e74c3c;
+}
+
+.actions .remove:hover {
+    background: #c0392b;
+}
+
+/* ================= EMPTY ================= */
+.empty {
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    color: #666;
+    margin-top: 40px;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 992px) {
+
+    .wishlist-items {
+
+        /* 2 CARDS */
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wishlist-card {
+        max-width: 320px;
+    }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 600px) {
+
+    .wishlist-container h1 {
+        font-size: 30px;
+    }
+
+    .wishlist-items {
+
+        /* 1 CARD */
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .wishlist-card {
+        max-width: 100%;
+    }
+
+    .wishlist-card img {
+        height: 260px;
+    }
+}

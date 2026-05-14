@@ -1,0 +1,46 @@
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #7494ec;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+}
+
+/* CONTENT */
+.footer-content p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* ICON CONTAINER */
+.social.icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* EACH ICON BOX */
+.icon-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* ICON IMAGE */
+.icon-box img {
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.icon-box img:hover {
+    transform: scale(1.2);
+}
+
+/* TEXT */
+.icon-box p {
+    font-size: 14px;
+}

@@ -1,0 +1,87 @@
+/* ===== CONTAINER ===== */
+.profile-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+/* ===== HEADING ===== */
+.profile-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* ===== CARD ===== */
+.profile-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== LEFT IMAGE ===== */
+.profile-left {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+.profile-left img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ===== RIGHT DETAILS ===== */
+.profile-right {
+    flex: 2;
+    min-width: 300px;
+}
+
+.profile-right p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.profile-actions {
+    margin-top: 20px;
+}
+
+.profile-actions .btn {
+    display: inline-block;
+    text-align: center;
+    padding: 10px 18px;
+    margin-right: 10px;
+    background: #7494ec;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.profile-actions .btn:hover {
+    background: #5a78d6;
+}
+
+.profile-actions .secondary {
+    background: #555;
+}
+
+.profile-actions .secondary:hover {
+    background: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}

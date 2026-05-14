@@ -1,0 +1,11 @@
+if ($update->execute()) {
+
+                $success = "Password Updated Successfully";
+                // header("Location: register.php?form=login");
+                
+
+                $email = "";
+                $new_password = "";
+                $confirm_password = "";
+
+            }

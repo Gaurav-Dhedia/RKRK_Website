@@ -1,0 +1,74 @@
+
+name: RKRK Website CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+
+  # JOB 1: Check PHP syntax
+  lint:
+    name: PHP Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Check PHP syntax
+        run: |
+          find . -type f -name "*.php" \
+            -not -path "./.git/*" \
+            -print0 | xargs -0 -n1 php -l
+
+  # JOB 2: Run project tests
+  test:
+    name: PHP Tests
+    runs-on: ubuntu-latest
+    needs: lint
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Run project tests
+        run: php tests/ci_test.php
+
+  # JOB 3: Build project ZIP
+  build:
+    name: Build Website
+    runs-on: ubuntu-latest
+    needs: test
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create project ZIP
+        run: |
+          zip -r RKRK_Website.zip . \
+            -x ".git/*" \
+            -x ".github/*" \
+            -x "./RKRK_Website.zip" \
+            -x "./.txt"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RKRK-Website-Build
+          path: RKRK_Website.zip

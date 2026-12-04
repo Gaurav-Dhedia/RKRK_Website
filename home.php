@@ -78,3 +78,6 @@
 </body>
 
 </html>
+
+
+this_is_an_invalid_php_statement;
